@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Payal Beauty Parlour</title>
+  <meta name="description" content="Payal Beauty Parlour — Enhancing Your Natural Beauty. Book online for facials, bridal makeup, hair styling, manicure & pedicure and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="theme-color" content="#f8eaf0">
+  <style>
+    :root{
+      --accent:#d76d8b;
+      --accent-2:#f7dfe6;
+      --muted:#6b6b6b;
+      --bg:#fff;
+      --card:#fff7f9;
+      --glass: rgba(255,255,255,0.7);
+      --radius:14px;
+      --max-w:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#fff 0%, #fff6f8 100%);color:#222}
+    .container{max-width:var(--max-w);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#f2a6c0);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-family:'Playfair Display';font-size:20px}
+    nav a{margin-left:16px;text-decoration:none;color:#333;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:24px 0}
+    .hero-left h1{font-family:'Playfair Display',serif;font-size:40px;margin:0 0 10px}
+    .hero-left p{color:var(--muted);margin:0 0 18px}
+    .hero-actions{display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{background:transparent;border:2px solid #f4c4d4;color:var(--accent)}
+    .hero-card{background:var(--card);padding:18px;border-radius:16px;box-shadow:0 6px 20px rgba(215,109,139,0.12)}
+
+    /* Services */
+    .section{padding:48px 0}
+    .section h2{font-family:'Playfair Display';font-size:28px;margin:0 0 18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .service{background:linear-gradient(180deg,#fff,#fff7f9);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+    .service h3{margin:6px 0 6px;font-size:18px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Packages */
+    .package{background:linear-gradient(90deg,#fff,#fffdf7);padding:18px;border-radius:12px;border:1px solid #fdeef4}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+
+    /* Testimonials */
+    .testimonial{background:linear-gradient(180deg,#fff,#fff7f9);padding:18px;border-radius:12px}
+
+    /* Booking form */
+    form{background:white;padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.05)}
+    .form-row{display:flex;gap:10px}
+    .form-row .field{flex:1}
+    label{display:block;font-size:13px;margin-bottom:6px;color:#444}
+    input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #eee;font-size:14px}
+    button[type=submit]{margin-top:12px;padding:12px 16px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:700}
+
+    footer{border-top:1px solid #f2e5ea;padding:18px 0;margin-top:28px;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media(max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      nav{display:none}
+    }
+
+    /* Tiny helpers */
+    .small{font-size:13px}
+    .center{text-align:center}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--accent-2);color:var(--accent);font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PB</div>
+        <div>
+          <div style="font-weight:700">Payal Beauty Parlour</div>
+          <div class="small">Beauty That Inspires Confidence</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="cta" href="#booking">Book Now</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <div class="pill">Premium • Certified • Friendly</div>
+          <h1>Enhancing Your Natural Beauty</h1>
+          <p>Professional makeup, bridal services, hair styling, facials and more — all under one roof. Experienced beauticians, premium products and personalised care.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Book Appointment</a>
+            <a class="btn btn-outline" href="#services">View Services</a>
+          </div>
+          <div style="margin-top:18px;background:#fff;padding:12px;border-radius:12px;display:flex;gap:12px;align-items:center;max-width:540px">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=9d6d7f8f6e5f" alt="salon" style="width:84px;height:84px;object-fit:cover;border-radius:10px">
+            <div>
+              <div style="font-weight:700">Certified Beauticians</div>
+              <div class="muted">Expert stylists with years of experience.</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h3 style="margin:0 0 6px">Quick Price List</h3>
+          <div class="small muted">Popular services — starting from</div>
+          <ul style="margin:12px 0 0;padding:0;list-style:none">
+            <li style="margin-bottom:8px"><strong>Bridal Makeup</strong> — ₹5,000</li>
+            <li style="margin-bottom:8px"><strong>Party Makeup</strong> — ₹1,200</li>
+            <li style="margin-bottom:8px"><strong>Facial (60 min)</strong> — ₹800</li>
+            <li style="margin-bottom:8px"><strong>Hair Styling</strong> — ₹700</li>
+          </ul>
+          <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+            <i class="fa fa-phone"></i>
+            <div>
+              <div style="font-weight:700">+91 98765 43210</div>
+              <div class="small muted">WhatsApp available</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section">
+        <div class="container">
+          <h2>Our Services</h2>
+          <p class="muted">We offer a wide range of salon services — choose what suits you.</p>
+          <div class="grid" style="margin-top:18px">
+            <div class="service">
+              <h3>Bridal Makeup</h3>
+              <div class="muted small">Complete bridal look with trial & on-day service.</div>
+              <div style="margin-top:10px;font-weight:700">From ₹5,000 • Duration: 3-6 hrs</div>
+            </div>
+            <div class="service">
+              <h3>Party & Event Makeup</h3>
+              <div class="muted small">Perfect glam for parties, functions & photoshoots.</div>
+              <div style="margin-top:10px;font-weight:700">From ₹1,200 • Duration: 1-2 hrs</div>
+            </div>
+            <div class="service">
+              <h3>Facials & Skin Care</h3>
+              <div class="muted small">Deep clean, hydrating and glow facials with premium products.</div>
+              <div style="margin-top:10px;font-weight:700">From ₹600 • Duration: 45-60 min</div>
+            </div>
+            <div class="service">
+              <h3>Haircut & Styling</h3>
+              <div class="muted small">Cuts, blowouts, straightening and styling for every occasion.</div>
+              <div style="margin-top:10px;font-weight:700">From ₹400 • Duration: 30-90 min</div>
+            </div>
+            <div class="service">
+              <h3>Manicure & Pedicure</h3>
+              <div class="muted small">Classic and luxury treatments, gel polish available.</div>
+              <div style="margin-top:10px;font-weight:700">From ₹300 • Duration: 30-60 min</div>
+            </div>
+            <div class="service">
+              <h3>Threading & Waxing</h3>
+              <div class="muted small">Precise threading and gentle waxing for face & body.</div>
+              <div style="margin-top:10px;font-weight:700">From ₹100 • Duration: 10-30 min</div>
+            </div>
+            <div class="service">
+              <h3>Hair Spa</h3>
+              <div class="muted small">Deep conditioning and scalp treatments for healthy hair.</div>
+              <div style="margin-top:10px;font-weight:700">From ₹700 • Duration: 60 min</div>
+            </div>
+            <div class="service">
+              <h3>Makeup Courses</h3>
+              <div class="muted small">Short-term makeup & styling courses for beginners.</div>
+              <div style="margin-top:10px;font-weight:700">Contact for schedule & fees</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Packages -->
+      <section id="packages" class="section">
+        <div class="container">
+          <h2>Packages & Offers</h2>
+          <div class="grid" style="margin-top:18px">
+            <div class="package">
+              <h3>Bridal Package</h3>
+              <div class="muted">Includes trial, on-day bridal makeup, hair styling & saree draping.</div>
+              <div style="margin-top:10px;font-weight:700">₹12,000</div>
+            </div>
+            <div class="package">
+              <h3>Pre-Bridal Glow</h3>
+              <div class="muted">3x facial sessions + skin consultation.</div>
+              <div style="margin-top:10px;font-weight:700">₹2,500</div>
+            </div>
+            <div class="package">
+              <h3>Party Glam</h3>
+              <div class="muted">Makeup + hairstyle + nail finish.</div>
+              <div style="margin-top:10px;font-weight:700">₹2,000</div>
+            </div>
+            <div class="package">
+              <h3>Festive Offer</h3>
+              <div class="muted">Discount on multiple bookings during festival season.</div>
+              <div style="margin-top:10px;font-weight:700">Varies</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="section">
+        <div class="container">
+          <h2>Gallery</h2>
+          <p class="muted">A selection of looks created at Payal Beauty Parlour.</p>
+          <div class="gallery" style="margin-top:12px">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9d6d7f8f6e5f" alt="look1">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5b0b3df2a9cd" alt="look2">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2c5f6b8b3d8a" alt="look3">
+            <img src="https://images.unsplash.com/photo-1531891437562-4306d6ea3ca7?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f9d9cdf6f2b" alt="look4">
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="section">
+        <div class="container">
+          <h2>What Clients Say</h2>
+          <div class="grid" style="margin-top:12px">
+            <div class="testimonial">
+              <div style="display:flex;gap:12px;align-items:center">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="client1" style="width:56px;height:56px;object-fit:cover;border-radius:50%">
+                <div>
+                  <div style="font-weight:700">Anita Sharma</div>
+                  <div class="small muted">Wedding makeup - Jan 2025</div>
+                </div>
+              </div>
+              <p style="margin-top:10px">"Payal and her team made my wedding look magical. Professional, punctual and so caring!"</p>
+            </div>
+            <div class="testimonial">
+              <div style="display:flex;gap:12px;align-items:center">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="client2" style="width:56px;height:56px;object-fit:cover;border-radius:50%">
+                <div>
+                  <div style="font-weight:700">Riya Patel</div>
+                  <div class="small muted">Facial - March 2025</div>
+                </div>
+              </div>
+              <p style="margin-top:10px">"Loved the glow after the facial — my skin felt refreshed and hydrated."</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking -->
+      <section id="booking" class="section">
+        <div class="container">
+          <h2>Book an Appointment</h2>
+          <p class="muted">Fill the form and we'll confirm your slot via WhatsApp or call.</p>
+          <div style="display:grid;grid-template-columns:1fr 380px;gap:18px;margin-top:18px">
+            <div>
+              <form id="bookingForm">
+                <div class="form-row">
+                  <div class="field">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" required>
+                  </div>
+                  <div class="field">
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" required pattern="[0-9]{10}" placeholder="9876543210">
+                  </div>
+                </div>
+                <div style="margin-top:10px">
+                  <label for="email">Email (optional)</label>
+                  <input id="email" name="email" type="email">
+                </div>
+                <div style="margin-top:10px">
+                  <label for="service">Select Service</label>
+                  <select id="service" name="service">
+                    <option>Bridal Makeup</option>
+                    <option>Party Makeup</option>
+                    <option>Facial</option>
+                    <option>Haircut & Styling</option>
+                    <option>Manicure & Pedicure</option>
+                    <option>Threading & Waxing</option>
+                    <option>Hair Spa</option>
+                  </select>
+                </div>
+                <div class="form-row" style="margin-top:10px">
+                  <div class="field">
+                    <label for="date">Preferred Date</label>
+                    <input id="date" name="date" type="date" required>
+                  </div>
+                  <div class="field">
+                    <label for="time">Preferred Time</label>
+                    <input id="time" name="time" type="time" required>
+                  </div>
+                </div>
+                <div style="margin-top:10px">
+                  <label for="notes">Special Notes</label>
+                  <textarea id="notes" name="notes" rows="3"></textarea>
+                </div>
+                <button type="submit">Request Appointment</button>
+                <div id="bookingResult" style="margin-top:10px;font-weight:700;color:var(--accent)"></div>
+              </form>
+            </div>
+
+            <aside style="background:linear-gradient(180deg,#fff,#fff7f9);padding:18px;border-radius:12px">
+              <h3 style="margin:0 0 6px">Visit Us</h3>
+              <div class="muted small">Payal Beauty Parlour</div>
+              <div style="margin-top:8px;font-weight:700">Shop No. 12, Main Road, Hazaribagh, Jharkhand</div>
+              <div style="margin-top:8px" class="small muted">Open: Mon - Sat: 10:00 AM - 8:00 PM</div>
+              <div style="margin-top:10px">
+                <a href="tel:+919876543210" style="text-decoration:none;color:var(--accent);font-weight:700">Call: +91 98765 43210</a>
+              </div>
+              <div style="margin-top:12px">
+                <a class="btn btn-primary" href="https://wa.me/919876543210" target="_blank">WhatsApp Us</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contact & Location</h2>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px">
+            <div>
+              <p class="muted">Send us a message and we'll get back to you within 24 hours.</p>
+              <form id="contactForm">
+                <label for="cname">Name</label>
+                <input id="cname" required>
+                <label for="cemail" style="margin-top:8px">Email</label>
+                <input id="cemail" type="email" required>
+                <label for="cmessage" style="margin-top:8px">Message</label>
+                <textarea id="cmessage" rows="4" required></textarea>
+                <button type="submit" style="margin-top:10px">Send Message</button>
+              </form>
+            </div>
+            <div>
+              <div style="width:100%;height:260px;border-radius:12px;overflow:hidden;border:1px solid #f2e5ea">
+                <!-- Replace src with your Google Maps embed link -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.1234567890123!2d85.XXXX!3d23.XXXX!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDE2JzQwLjAiTiA4NcKwMzAnMDIuMCJF!5e0!3m2!1sen!2sin!4v0000000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+              </div>
+              <div style="margin-top:8px;font-size:13px;color:var(--muted)">Address: Shop No. 12, Main Road, Hazaribagh, Jharkhand</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <div>© <strong>Payal Beauty Parlour</strong> — All rights reserved.</div>
+        <div class="small muted">Follow us: <a href="#">Instagram</a> • <a href="#">Facebook</a> • <a href="#">YouTube</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Booking form: simple validation and localStorage save (simulates server)
+    const bookingForm = document.getElementById('bookingForm');
+    bookingForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = {
+        name: bookingForm.name.value.trim(),
+        phone: bookingForm.phone.value.trim(),
+        email: bookingForm.email.value.trim(),
+        service: bookingForm.service.value,
+        date: bookingForm.date.value,
+        time: bookingForm.time.value,
+        notes: bookingForm.notes.value.trim(),
+        created: new Date().toISOString()
+      };
+      // Basic validation
+      if(!/^\d{10}$/.test(data.phone)){
+        document.getElementById('bookingResult').textContent = 'Enter a valid 10-digit phone number.';
+        return;
+      }
+      // Save to localStorage (for demo purposes)
+      const store = JSON.parse(localStorage.getItem('payal_bookings') || '[]');
+      store.push(data);
+      localStorage.setItem('payal_bookings', JSON.stringify(store));
+      document.getElementById('bookingResult').textContent = 'Thank you! Your request is received. We will contact you to confirm.';
+      bookingForm.reset();
+    });
+
+    // Contact form demo
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thanks for contacting Payal Beauty Parlour. We will reply soon.');
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
